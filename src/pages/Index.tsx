@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Compass, Sparkles, Target, Clock, CheckCircle2, ChevronRight, Heart, Brain, Briefcase } from "lucide-react";
+import { Compass, Sparkles, Target, Clock, CheckCircle2, ChevronRight, Heart, Brain, Briefcase, Scale } from "lucide-react";
 export default function Index() {
   const navigate = useNavigate();
   const features = [{
@@ -58,6 +58,10 @@ export default function Index() {
             <Button size="xl" variant="hero" onClick={() => navigate("/assessment")} className="group">
               Start Free Assessment
               <ChevronRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+            </Button>
+            <Button size="xl" variant="outline" onClick={() => navigate("/compare")} className="group">
+              <Scale className="w-5 h-5" />
+              Compare Careers
             </Button>
           </div>
 
